@@ -1,0 +1,1 @@
+local Library = loadstring(game:HttpGet('https://raw.githubusercontent.com/iliekmen/i-liek-men-project/main/peacock%20but%20better%20(removed%20hide%20gui%20and%20notifcation)', true))()
